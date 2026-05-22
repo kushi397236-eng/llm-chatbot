@@ -1,0 +1,24 @@
+Final Year Project Guidelines
+
+Every student must submit a final year project in the last semester.
+Projects can be individual or group-based depending on department rules.
+Each project must have a guide approved by the department.
+
+Project Deliverables:
+- Project report
+- Source code
+- Project presentation
+- Demo video
+
+Plagiarism:
+Plagiarism above 20% is strictly not allowed.
+Projects found with high plagiarism will be rejected.
+
+Project Evaluation:
+Evaluation is based on originality, implementation, presentation, and documentation.
+Internal evaluation carries 50 marks.
+External evaluation carries 50 marks.
+
+Project Submission:
+Soft copy and hard copy must be submitted before the deadline.
+Late submission may lead to penalty or rejection.

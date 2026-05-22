@@ -1,0 +1,38 @@
+College Information System
+
+The college offers undergraduate and postgraduate programs in Engineering, Science, Commerce, and Management.
+The academic year is divided into two semesters: odd semester and even semester.
+
+College working hours are from 9:00 AM to 4:30 PM, Monday to Friday.
+Saturday is a working day only for special events or examinations.
+Sunday is a holiday.
+
+Attendance Policy:
+Students must maintain a minimum of 75% attendance in each subject.
+If attendance is below 75%, students are not allowed to appear for examinations.
+Medical certificates may be considered only in genuine cases.
+
+Examination Rules:
+Internal assessments include assignments, quizzes, and internal exams.
+Final semester exams are conducted at the end of each semester.
+Malpractice during exams is strictly prohibited and can lead to suspension.
+
+Library Rules:
+The library is open from 9:00 AM to 6:00 PM.
+Students must carry their ID cards to enter the library.
+Books can be issued for 14 days.
+Late return of books will attract a fine.
+
+Hostel Facilities:
+Separate hostels are available for boys and girls.
+Hostel entry time is 9:30 PM.
+Visitors are allowed only during visiting hours.
+
+Scholarships:
+Merit-based and government scholarships are available.
+Students must apply through the official scholarship portal.
+
+Placements:
+The college has a dedicated placement cell.
+Top recruiting companies include TCS, Infosys, Wipro, Accenture, and Capgemini.
+Final-year students are eligible for campus placements.
